@@ -1,0 +1,18 @@
+nums = [-4,-1,0,3,10]
+left=0
+right=len(nums)-1
+result = [0] * len(nums)
+write=len(nums)-1
+while left <= right:
+    left_sq=nums[left]*nums[left]
+    right_sq=nums[right]*nums[right]
+    if left_sq > right_sq:
+        result[write]=left_sq
+        left+=1
+    else:
+        result[write]=right_sq
+        right-=1
+    write -= 1
+print(result)
+
+easy fakt te result imp and write bs easy 
