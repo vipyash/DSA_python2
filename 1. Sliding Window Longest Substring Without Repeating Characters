@@ -1,0 +1,12 @@
+s = "pwwkew"
+current = ""
+best = 0
+
+for ch in s:
+    if ch in current:
+        # Slide the window past the previous occurrence of ch
+        current = current[current.index(ch) + 1:]
+    current += ch
+    best = max(best, len(current))
+
+print(best)  # 3 ("wke")
